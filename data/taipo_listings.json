@@ -1,8 +1,8 @@
 {
   "district": "大埔區",
   "interval_hours": 12,
-  "updated_at": "2026-12-24 15:07 HKT",
-  "next_scheduled_at": "2026-12-25 03:07 HKT",
+  "updated_at": "2026-12-25 03:26 HKT",
+  "next_scheduled_at": "2026-12-25 15:26 HKT",
   "stats": {
     "raw_total": 0,
     "merged_units": 0,
